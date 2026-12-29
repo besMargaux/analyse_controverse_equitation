@@ -16,4 +16,4 @@ Comparer la réception et le cadrage des controverses selon **trois catégories 
 * **Engagement relatif :** Les chaînes spécialisées équestres affichent un taux d'engagement **7 fois supérieur** aux médias généralistes francophones (5,2 à 5,6 commentaires pour 1 000 vues contre 0,75).
 * **Polarité lexicale :** Prédominance de la sanction morale dans les médias anglophones (*abuse, whip, banned*) face à un registre juridique et de soutien dans le corpus francophone (*justice, courage*).
 
-![Tonalité des commentaires selon le type d'acteur](graphique_sentiments.png)
+![Tonalité des commentaires selon le type d'acteur](result/graphique_sentiments.png)
